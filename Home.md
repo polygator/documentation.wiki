@@ -23,7 +23,7 @@ Compact (1U) standalone device for storing hundreds of SIM-cards and keeping SIM
 Remote SIM management software. The "must have" component for any setup where SIM-bank(s) envolved.
 
 
-### [GSM-combiner / GSM-splitter](gsm-combiner/gsm-splitter)
+### [GSM-combiner / GSM-splitter](gsm-splitter)
 
 
 ## By application
