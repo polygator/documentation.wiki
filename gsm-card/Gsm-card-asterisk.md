@@ -8,6 +8,107 @@ Asterisk version: <=11
 
 ## Installation
 
+Installation chan-polygator.
+
+Requirements.
+
+1. asterisk with development files. verison 1.6.x.x and higher.
+2. polygator-linux.
+3. libvinetic.
+
+Installation.
+
+1. Install asterisk from source or packet manager (with development files).
+
+2. Install polygator-linux kernel modules.
+
+Compile and install from source directory by:
+
+- make
+- make install
+- depmod
+
+For K32 ISA boards is needed additional installation for sysvinit scripts:
+
+- make sysvinit_install
+
+3. Install libvinetic.
+
+Compile and install from source directory by:
+
+- ./configure --prefix=/usr
+- make
+- make install
+
+4. Install chan-polygator.
+
+Compile and install from source directory by:
+
+- ./configure --prefix=/path/to/asterisk/prefix
+- make
+or on some system
+- make CFLAGS="-g -O0"
+- make install
+
+NOTE:
+1. Before run configuration script you may customize some default options by editing
+"defaults" file. Key and values has same reason as in CLI or configuration file.
+2. chan-polygator try to discover asterisk data directory for installing firmware files.
+
+- ./configure --prefix=/path/to/asterisk/prefix
+...........
+checking for asterisk directory "astdatadir"... "/path/to/asterisk/datadir"
+...........
+
+It must be directory as shown by asterisk CLI command
+> core show settings
+...........
+
+Directories.
+
+...........
+  Data directory:              /path/to/asterisk/datadir
+...........
+
+If configuration script and asterisk paths is different, need specify asterisk
+data directory explicit in asterisk.conf.
+
+[directories]
+astdatadir => /path/to/asterisk/datadir
+...........
+
+Remove if exist exclamation mark (!) after [directories] to enable directories
+configuration sections.
+
+
+
+Dialplan configuration with chan-polygator.
+
+For establishing call through chan-polygator Asterisk dialplan may content next extensions.
+
+For request channel from all active channels on all installed boards:
+exten =>  0981234567,1,Dial(PGGSM/+38${EXTEN})
+
+For request channel from channel group(trunk):
+exten =>  0981234567,1,Dial(PGGSM/TRUNK[trunk]/+38${EXTEN})
+or
+exten =>  0981234567,1,Dial(PGGSM/TR[trunk]/+38${EXTEN})
+
+For request channel with known name:
+exten =>  0981234567,1,Dial(PGGSM/CHANNEL[channel]/+38${EXTEN})
+or
+exten =>  0981234567,1,Dial(PGGSM/CH[channel]/+38${EXTEN})
+
+For request channel with known IMSI:
+exten =>  0981234567,1,Dial(PGGSM/IMSI[imsi]/+38${EXTEN})
+
+For request channel with known ICCID of SIM:
+exten =>  0981234567,1,Dial(PGGSM/ICCID[iccid]/+38${EXTEN})
+
+For request channel from specified PLMN:
+exten =>  0981234567,1,Dial(PGGSM/PLMN[mccmnc]/+38${EXTEN})
+where mccmnc - digital presentation of Mobile Country Code and Mobile Network Code.
+
 ## Configuration
 
 CLI> polygator
