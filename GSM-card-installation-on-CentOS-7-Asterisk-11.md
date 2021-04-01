@@ -42,6 +42,10 @@ execute __lspci__ - you should see lines reading "Unassigned class [ff00]: Indig
 
 yum install wget
 
+#### Install mc
+
+yum install mc
+
 #### Disable SELINUX
 
 sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux
