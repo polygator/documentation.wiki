@@ -1,12 +1,20 @@
-GSM card Polygator installation on CentOS 7 Asterisk 11
-
 Two main components are required for GSM-card to work with Asterisk:
 
-1. GSM-card hardware driver - polygator-linux
-2. GSM-card Asterisk module (Asterisk channel driver) - chan-polygator
+1. GSM-card hardware driver - __polygator-linux__
+2. GSM-card Asterisk module (Asterisk channel driver) - __chan-polygator__
 
-You can install polygator-linux and Asterisk in any order. Check if installation was successfull for each one.
+Installation sequence:
 
-Before getting to installation of __chan-polygator__ you need to have successfully installed:
-- polygator-linux
-- Asterisk (version <= 11)
+1. Asterisk (from source or via packet manager but with development files)
+2. polygator-linux
+3. chan-polygator
+
+or 
+
+1. polygator-linux
+1. Asterisk (from source or via packet manager but with development files)
+3. chan-polygator
+
+You can install polygator-linux and Asterisk in any order. Make sure each installation was successfull (see recommended checks in our DOCs).
+
+Get to installing __chan-polygator__ only after you have __polygator-linux__ and __Asterisk (version <= 11)__ successfully installed.
