@@ -1,0 +1,1 @@
+Installing GSM-card on CentOS 7 / Asterisk v.11
