@@ -36,7 +36,7 @@ Software Selection: Minimal install
 
 __yum install pciutils__
 
-execute __lspci__ - you should see lines reading "Unassigned class [ff00]: Indigita Corporation Device bede (rev 01)" in the list for each GSM-board inserted. If you have 1 board - you should see 1 record.
+execute __lspci__ - you should see lines reading "Unassigned class [ff00]: Indigita Corporation Device bede (rev 01)" in the list for each GSM-board inserted. If you have 1 board - you should see 1 similar record in a list of other PCI-bus devices.
 
 #### Install wget
 
