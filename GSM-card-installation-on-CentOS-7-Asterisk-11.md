@@ -1,0 +1,1 @@
+GSM card installation on CentOS 7 Asterisk 11
