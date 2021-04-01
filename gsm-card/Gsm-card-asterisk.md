@@ -4,7 +4,7 @@
 
 OS: Linux
 CPU: x86
-Asterisk version: <=13
+Asterisk version: <=11
 
 ## Installation
 
