@@ -21,7 +21,7 @@ You can install polygator-linux and Asterisk in any order. Make sure each instal
 
 Get to installing __chan-polygator__ only after you have __polygator-linux__ and __Asterisk (version <= 11)__ successfully installed.
 
-## 1. CentOS setup & hardware check
+## 1. CentOS setup & GSM-board presense check
 
 ISO Image: http://centos.mirror.omnilance.com/7.9.2009/isos/x86_64/
 
