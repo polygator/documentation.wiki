@@ -148,9 +148,9 @@ __yum install libtool__
 
 after reboot
 
-having asterisk installed 
+(having asterisk installed earlier)
 
-start Asterisk console __asterisk -rvv__
+connect to Asterisk with you preffered console command like __asterisk -rvv__
 
 type __polygator__ and press [TAB] - you should see command line tips, it means polygator subsystem already present inside Asterisk
 
