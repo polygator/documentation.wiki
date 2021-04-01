@@ -59,9 +59,11 @@ check with __sestatus__
 you should see SELinux: Disabled
 
 
-## Asterisk 11 setup
+## 1. Asterisk 11 setup
 
-## polygator-linux setup (using GIT)
+__standard Asterisk 11 installation procedure will be described here__
+
+## 2. polygator-linux setup (using GIT)
 
 Go to folder /usr/src/ (or any preffered to store source files)
 
@@ -111,7 +113,7 @@ You should see names like ttyPG0 ttyPG1 ... ttyPG7 and sim0 sim1 ... sim7
 These ttyPG* enpoints are basucally GSM-modems ready to accept AT-commands
 
 
-## chan-polygator setup
+## 3. chan-polygator setup
 
 __cd /usr/src/__
 
