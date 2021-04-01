@@ -21,7 +21,7 @@ You can install polygator-linux and Asterisk in any order. Make sure each instal
 
 Get to installing __chan-polygator__ only after you have __polygator-linux__ and __Asterisk (version <= 11)__ successfully installed.
 
-## CentOS setup & hardware check
+## 1. CentOS setup & hardware check
 
 ISO Image: http://centos.mirror.omnilance.com/7.9.2009/isos/x86_64/
 
@@ -59,11 +59,11 @@ check with __sestatus__
 you should see SELinux: Disabled
 
 
-## 1. Asterisk 11 setup
+## 2. Asterisk 11 setup
 
 __standard Asterisk 11 installation procedure will be described here__
 
-## 2. polygator-linux setup (using GIT)
+## 3. polygator-linux setup (using GIT)
 
 Go to folder /usr/src/ (or any preffered to store source files)
 
@@ -113,7 +113,7 @@ You should see names like ttyPG0 ttyPG1 ... ttyPG7 and sim0 sim1 ... sim7
 These ttyPG* enpoints are basucally GSM-modems ready to accept AT-commands
 
 
-## 3. chan-polygator setup
+## 4. chan-polygator setup
 
 __cd /usr/src/__
 
