@@ -34,23 +34,23 @@ Software Selection: Minimal install
 
 #### Is GSM-card present?
 
-yum install pciutils
+__yum install pciutils__
 
 execute __lspci__ - you should see lines reading "Unassigned class [ff00]: Indigita Corporation Device bede (rev 01)" in the list for each GSM-board inserted. If you have 1 board - you should see 1 record.
 
 #### Install wget
 
-yum install wget
+__yum install wget__
 
 #### Install mc
 
-yum install mc
+__yum install mc__
 
 #### Disable SELINUX
 
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux
+__sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux__
 
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config
+__sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config__
 
 reboot
 
