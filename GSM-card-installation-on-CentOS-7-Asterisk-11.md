@@ -113,7 +113,7 @@ You should see names like ttyPG0 ttyPG1 ... ttyPG7 and sim0 sim1 ... sim7
 These ttyPG* enpoints are basucally GSM-modems ready to accept AT-commands
 
 
-## 4. chan-polygator setup
+## 4. chan-polygator setup (using GIT)
 
 __cd /usr/src/__
 
