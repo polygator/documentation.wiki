@@ -26,7 +26,7 @@ Provides unlimited low-level access to GSM-channels with AT-commands
 
 ## Installation Manuals
 
-### [GSM-card installation on CentOS 7 Asterisk 11 (voice/sms)](GSM-card-installation-on-CentOS-7-Asterisk-11)
+### [GSM-card installation on CentOS 7 Asterisk 11 (voice/sms & optional FreePBX v13)](GSM-card-installation-on-CentOS-7-Asterisk-11)
 
 Installing GSM-card for voice/sms applications on CentOS 7 Asterisk 11. Optional installaton of FreePBX v13 is possible.
 
