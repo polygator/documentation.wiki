@@ -8,11 +8,11 @@ You need to agree firmware type on placing the order. The manufacturer applies t
 
 There are 3 main firmware types:
 
-- The SMS-firmware. Intended for high-load sms/data applications using AT-commands. It is NOT supported by Asterisk targetted branches of polygator-linux driver and chan-polygator module.
-
 - The Voice-firmware version #1. Intended to use with Asterisk v11 (and earlier) for voice and low-load sms applications. It is compatible with Asterisk targetted branches of ploygator-linux driver and chan-polygator module.
 
 - The Voice-firmware version #2 (under development). Intended to use with Asterisk v13 (and higher) for voice and low-load sms applications.
+
+- The SMS-firmware. Intended for high-load sms/data applications using AT-commands. It is NOT supported by Asterisk targetted branches of polygator-linux driver and chan-polygator module.
 
 ## General Information
 
