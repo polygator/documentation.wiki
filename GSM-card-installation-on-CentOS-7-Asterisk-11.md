@@ -113,19 +113,20 @@ These ttyPG* enpoints are basucally GSM-modems ready to accept AT-commands
 
 need to install libvinetic first
 
-cd /usr/src/
-git clone https://github.com/mxmtar/libvinetic.git
+__cd /usr/src/__
 
-cd /usr/src/libvinetic 
+__git clone https://github.com/mxmtar/libvinetic.git__
 
-autoreconf -vfi
+__cd /usr/src/libvinetic__
+
+__autoreconf -vfi__
 
 (!1 may have AC_PROG_LIBTO error here)
 
-./configure --prefix=/usr
+__./configure --prefix=/usr__
 
-make
-make install
+__make__
+__make install__
 
 
 Installing chan-polygator
