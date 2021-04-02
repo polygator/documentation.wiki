@@ -14,14 +14,18 @@ There are 3 main firmware types:
 
 - The Voice-firmware version #2 (under development). Intended to use with Asterisk v13 (and higher) for voice and low-load sms applications.
 
-## [Installing as an Asterisk channel (voice/sms)](Gsm-card-asterisk)
+## General Information
+
+### [Installing as an Asterisk channel (voice/sms)](Gsm-card-asterisk)
 
 Provides voice and SMS functionality, as well as extensive list of CLI-commands
 
-## [Installing as a modem pool (sms/data)](Gsm-card-modem-pool)
+### [Installing as a modem pool (sms/data)](Gsm-card-modem-pool)
 
 Provides unlimited low-level access to GSM-channels with AT-commands
 
-## [GSM-card installation on CentOS 7 Asterisk 11 (voice/sms)](GSM-card-installation-on-CentOS-7-Asterisk-11)
+## Installation Manuals
+
+### [GSM-card installation on CentOS 7 Asterisk 11 (voice/sms)](GSM-card-installation-on-CentOS-7-Asterisk-11)
 
 Installing GSM-card for voice/sms applications
