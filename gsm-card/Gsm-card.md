@@ -20,7 +20,7 @@ Provides voice and SMS functionality, as well as extensive list of CLI-commands
 
 ## [Installing as a modem pool (sms/data)](Gsm-card-modem-pool)
 
-Provides unlimited low-level access to GSM-modules with AT-commands
+Provides unlimited low-level access to GSM-channels with AT-commands
 
 ## [GSM-card installation on CentOS 7 Asterisk 11 (voice/sms)](GSM-card-installation-on-CentOS-7-Asterisk-11)
 
