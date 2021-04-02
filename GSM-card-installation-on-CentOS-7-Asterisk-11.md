@@ -89,10 +89,6 @@ __make install_asterisk_owner_udev_rules__
 
 #### !1 missing headers
 
-__yum install kernel-devel__
-
-or
-
 __yum install kernel-devel-$(uname -r)__
 
 further assuming our kernel is 3.10.0-1160.el7.x86_64
@@ -115,6 +111,25 @@ These ttyPG* enpoints are basucally GSM-modems ready to accept AT-commands
 
 ## 4. chan-polygator setup (using GIT)
 
+need to install libvinetic first
+
+cd /usr/src/
+git clone https://github.com/mxmtar/libvinetic.git
+
+cd /usr/src/libvinetic 
+
+autoreconf -vfi
+
+(!1 may have AC_PROG_LIBTO error here)
+
+./configure --prefix=/usr
+
+make
+make install
+
+
+Installing chan-polygator
+
 __cd /usr/src/__
 
 __git clone -b revert-1.7.8 https://github.com/mxmtar/chan-polygator.git__
@@ -122,8 +137,6 @@ __git clone -b revert-1.7.8 https://github.com/mxmtar/chan-polygator.git__
 __cd /usr/src/chan-polygator__
 
 __autoreconf -vfi__
-
-(!1 may have AC_PROG_LIBTO error here)
 
 __./configure --prefix=/usr__
 
