@@ -3,7 +3,6 @@
 ## System requirements
 
 OS: Linux
-CPU: x86
 
 ## Installation
 
