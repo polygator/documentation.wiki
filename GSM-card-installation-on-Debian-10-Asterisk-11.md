@@ -1,1 +1,0 @@
-darft of GSM card installation on Debian 10 Asterisk 11
