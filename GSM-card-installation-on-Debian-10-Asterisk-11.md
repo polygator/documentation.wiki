@@ -36,6 +36,8 @@ __apt-get upgrade__
 
 execute __lspci__ - you should see lines reading "Unassigned class [ff00]: Indigita Corporation Device bede (rev 01)" in the list for each GSM-board inserted. If you have 1 board - you should see 1 similar record in a list of other PCI-bus devices.
 
+This should work even before you install any driver. In other words you should be able to see this line after GSM-boards(s) insterted and powered without any additional installs yet.
+
 #### Install wget
 
 __apt-get install wget__
