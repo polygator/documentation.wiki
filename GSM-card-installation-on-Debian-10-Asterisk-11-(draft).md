@@ -55,22 +55,28 @@ __tar xvfz asterisk-11.25.3.tar.gz__
 
 __cd asterisk-11.25.3__
 
-__!! VERY IMPORTANT: Don't do ./contrib/scripts/install_prereq install__
+### __!! VERY IMPORTANT: Don't do ./contrib/scripts/install_prereq install__
 
 proceed with ./configure command inside Asterisk folder, note errors and add dependencies step by step till ./configure executes without errors
 
 coommon list of references is:
 
 __apt-get install termcap__
+
 __apt-get install ncurses.dev__
+
 __apt-get install libxml2-dev__
+
 __apt-get install libsqlite3-dev__
 
 once ./configure finishes without errors you can proceed to normal Asterisk install routine of your preference, basic steps are:
 
 __make__
+
 __make install__
+
 __make samples__
+
 __make config__
 
 now you should be able to run Asterisk
@@ -114,6 +120,7 @@ __apt-get install build-essential g++ automake autoconf gnu-standards autoconf-d
 Need to install libvinetic first:
 
 __cd /usr/src/__
+
 __git clone https://github.com/mxmtar/libvinetic.git__
 
 (now will have /usr/src/libvinetic folder created)
@@ -121,12 +128,15 @@ __git clone https://github.com/mxmtar/libvinetic.git__
 Execute:
 
 __autoreconf -vfi__
+
 __./configure --prefix=/usr__
 
 __make__
+
 __make install__
 
 __cd /usr/src/__
+
 __git clone -b revert-1.7.8 https://github.com/mxmtar/chan-polygator.git__
 
 
@@ -135,9 +145,11 @@ Chan-polygator Installation
 __cd /usr/src/chan-polygator__
 
 __autoreconf -vfi__
+
 __./configure --prefix=/usr__
 
 __make__
+
 __make install__
 
 reboot
