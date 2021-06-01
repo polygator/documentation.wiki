@@ -25,8 +25,8 @@ Get to installing __chan-polygator__ only after you have __polygator-linux__ and
 
 Tested with Debian 10 netinst, also make sure you install SSH, and update the system
 
-apt-get update
-apt-get upgrade
+__apt-get update__
+__apt-get upgrade__
 
 ### Optional Fixes & Checks
 
@@ -45,19 +45,19 @@ __apt-get install mc__
 
 ## 2. Asterisk 11 setup
 
-apt install build-essential linux-headers-`uname -r`
+__apt install build-essential linux-headers-`uname -r`__
 
-cd usr/src/
+__cd usr/src/__
 
-wget http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/asterisk-11.25.3.tar.gz
+__wget http://downloads.asterisk.org/pub/telephony/asterisk/old-releases/asterisk-11.25.3.tar.gz__
 
-tar xvfz asterisk-11.25.3.tar.gz
+__tar xvfz asterisk-11.25.3.tar.gz__
 
-cd asterisk-11.25.3
+__cd asterisk-11.25.3__
 
-__IMPORTANT: Don't do ./contrib/scripts/install_prereq install__
+__!! VERY IMPORTANT: Don't do ./contrib/scripts/install_prereq install__
 
-proceed with ./configure command inside Asterisk folder, note errors and add dependencies
+proceed with ./configure command inside Asterisk folder, note errors and add dependencies step by step till ./configure executes without errors
 
 coommon list of references is:
 
