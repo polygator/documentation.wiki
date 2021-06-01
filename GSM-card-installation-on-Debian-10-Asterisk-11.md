@@ -1,3 +1,5 @@
+## (draft)
+
 ## INTRODUCTION
 
 Two main components are required for GSM-card to work with Asterisk:
