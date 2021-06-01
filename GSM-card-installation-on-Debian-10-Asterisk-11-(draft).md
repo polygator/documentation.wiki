@@ -113,10 +113,10 @@ __apt-get install build-essential g++ automake autoconf gnu-standards autoconf-d
 
 Need to install libvinetic first:
 
-cd /usr/src/
-git clone https://github.com/mxmtar/libvinetic.git
+__cd /usr/src/__
+__git clone https://github.com/mxmtar/libvinetic.git__
 
-(now will have /usr/src/libvinetic folder)
+(now will have /usr/src/libvinetic folder created)
 
 Execute:
 
